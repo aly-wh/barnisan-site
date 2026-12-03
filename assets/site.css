@@ -15,3 +15,6 @@
 @media(max-width:680px){.intro h1{max-width:none}.intro .ornament{display:none}.bar,footer{padding-block:14px}.bar .mark,footer .mark{font-size:1.25rem}.mark::before{width:1.9rem;height:1.9rem}}
 
 @media (min-width:681px){.intro h1{font-size:clamp(3.35rem,8.1vw,7.1rem);max-width:68%}.intro .ornament{right:1.5%;width:clamp(130px,27vw,340px);height:clamp(145px,28vw,355px)}}
+
+/* Match the captured phone display and hide its black corner fill. */
+.governor .stack img, .gallery.governor img { border-radius: 15% / 7%; }
