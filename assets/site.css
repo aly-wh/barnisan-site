@@ -13,3 +13,5 @@
 .lab:not(.standalone){background:#f0e5df;color:var(--fg)}.lab:not(.standalone) .tag,.lab:not(.standalone) .jump{color:var(--hot)}
 .privacy-page .policy .callout{background:#f0e5df}
 @media(max-width:680px){.intro h1{max-width:none}.intro .ornament{display:none}.bar,footer{padding-block:14px}.bar .mark,footer .mark{font-size:1.25rem}.mark::before{width:1.9rem;height:1.9rem}}
+
+@media (min-width:681px){.intro h1{font-size:clamp(3.35rem,8.1vw,7.1rem);max-width:68%}.intro .ornament{right:1.5%;width:clamp(130px,27vw,340px);height:clamp(145px,28vw,355px)}}
